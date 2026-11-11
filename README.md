@@ -13,6 +13,14 @@ mvn archetype:generate                               \
 
 ## Release Notes
 
+### 1.4.1
+- Synchronised with vaadin-jooq-template: Spring Boot 4.1.1, Vaadin 25.3.4, jOOQ 3.21.9, jooq-spring 1.1.3,
+  vaadin-jooq 2.1.5, Flyway plugin 13.11.1, Playwright 1.64.0, ArchUnit 1.5.1, NullAway 0.14.2,
+  Spring Java Format 0.0.48
+- Maven 3.10.0 in the generated project's wrapper
+- `UserWithRoles` implements `equals`/`hashCode` so grid items match across fetches
+- Replaced deprecated `LoginI18n.createDefault()`
+
 ### 1.4.0
 - Synchronised with vaadin-jooq-template: Spring Boot 4.1.0, Vaadin 25.2.6, jOOQ 3.21.7, Flyway plugin 13.2.0,
   Playwright 1.62.0, ArchUnit 1.5.0, JaCoCo 0.8.15, JSpecify 1.0.1, ErrorProne 2.50.0, NullAway 0.13.8
