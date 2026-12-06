@@ -51,15 +51,15 @@ When adding new features, create a new module package (e.g., `product`, `order`)
 ## Technology Stack
 
 ### Core Technologies
-- **Spring Boot 4.1.1**: Application framework (Java 25)
-- **Vaadin 25.3.4**: UI framework (server-side Java UI)
+- **Spring Boot 4.2.0**: Application framework (Java 25)
+- **Vaadin 25.3.5**: UI framework (server-side Java UI)
 - **jOOQ 3.21.9**: Type-safe database access
 - **PostgreSQL**: Database (via Testcontainers for development)
 - **Spring Security**: Authentication and authorization with JWT tokens
 - **Flyway**: Database migrations
 
 ### Key Libraries
-- **jooq-spring** (1.1.3): jOOQ integration with Spring transactions
+- **jooq-spring** (1.2.0): jOOQ integration with Spring transactions
 - **vaadin-jooq** (2.1.5): Vaadin Grid data providers for jOOQ
 - **Line Awesome**: Icon library
 
