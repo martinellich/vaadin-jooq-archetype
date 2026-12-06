@@ -13,6 +13,11 @@ mvn archetype:generate                               \
 
 ## Release Notes
 
+### 1.5.1
+- Synchronised with vaadin-jooq-template: Spring Boot 4.2.0, Vaadin 25.3.5, jooq-spring 1.2.0, jooq-utilities 1.1.5,
+  Flyway plugin 13.12.2, Playwright 1.65.1, JaCoCo 0.8.16, ErrorProne 2.52.0, NullAway 0.14.3
+- Maven 3.10.1 in the generated project's wrapper
+
 ### 1.4.1
 - Synchronised with vaadin-jooq-template: Spring Boot 4.1.1, Vaadin 25.3.4, jOOQ 3.21.9, jooq-spring 1.1.3,
   vaadin-jooq 2.1.5, Flyway plugin 13.11.1, Playwright 1.64.0, ArchUnit 1.5.1, NullAway 0.14.2,
