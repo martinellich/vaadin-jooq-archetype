@@ -8,10 +8,16 @@ https://martinelli.ch/the-simon-martinelli-stack-a-pragmatic-approach-to-full-st
 mvn archetype:generate                               \
 -DarchetypeGroupId=ch.martinelli.oss                 \
 -DarchetypeArtifactId=vaadin-jooq-archetype          \
--DarchetypeVersion=1.4.0
+-DarchetypeVersion=1.5.2
 ```
 
 ## Release Notes
+
+### 1.5.2
+- Synchronised with vaadin-jooq-template: Spring Boot 4.2.1, Vaadin 25.4.0, jOOQ 3.21.10, Flyway plugin 13.15.0,
+  Playwright 1.65.2, Drama Finder 2.2.6, ErrorProne 2.54.0, NullAway 0.14.4, Jakarta XML Bind API 4.0.6
+- Maven 3.10.3 in the generated project's wrapper
+- Replaced deprecated `DownloadEvent.setFileName()` with `fileName()`
 
 ### 1.5.1
 - Synchronised with vaadin-jooq-template: Spring Boot 4.2.0, Vaadin 25.3.5, jooq-spring 1.2.0, jooq-utilities 1.1.5,

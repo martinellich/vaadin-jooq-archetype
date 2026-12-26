@@ -111,7 +111,7 @@ public class MainLayout extends AppLayout implements AfterNavigationObserver {
 
 			var avatar = new Avatar("%s %s".formatted(user.getFirstName(), user.getLastName()));
 			avatar.setImageHandler(downloadEvent -> {
-				downloadEvent.setFileName("profile-pic.jpg");
+				downloadEvent.fileName("profile-pic.jpg");
 				downloadEvent.getOutputStream().write(user.getPicture());
 			});
 			avatar.setThemeName("xsmall");
